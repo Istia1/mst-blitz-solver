@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+*keypair*.json
+transcripts*.tar.gz
+kit-extract/
+work/
